@@ -8,7 +8,7 @@ Yeh meri personal portfolio website hai, jo HTML, CSS aur JavaScript se banayi g
 ![Portfolio Screenshot](screenshot.png)
 
 ## Features
-- Responsive design, jo mobile aur laptop dono par theek dikhta hai
+
 - Dark aur light mode button
 - Typing effect wala heading
 - About Me, Education, Skills, Projects aur Contact sections
