@@ -3,7 +3,7 @@ Personal portfolio website built with HTML, CSS and JavaScript. Includes dark/li
 # Personal Portfolio Website
 Yeh meri personal portfolio website hai, jo HTML, CSS aur JavaScript se banayi gayi hai. Isme meri photo, education, skills, projects aur contact form hai.
 
-**Live Website:** [https://sahil-repo.github.io/portfolio/](https://sahil-repo.github.io/portfolio/)
+**Live Website:** [https://sahil-repo.github.io/Portfolio/](https://sahil-repo.github.io/Portfolio/)
 
 ![Portfolio Screenshot](screenshot.png)
 
